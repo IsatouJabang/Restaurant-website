@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tulkuya Signs | Menu</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: system-ui, sans-serif;
+            background-color: beige;
+            color: black;
+            line-height: 1.6rem;
+        }
+
+        .menu-header {
+            text-align: center;
+            background-color: brown;
+            color: white;
+            padding: 3rem 2rem;
+        }
+
+        .menu-restaurant-name {
+            font-size: 3rem;
+            margin: 0;
+        }
+
+        .menu-subtitle {
+            font-size: 1.2rem;
+        }
+
+        .menu-section {
+            padding: 4rem 2rem;
+            max-width: 60rem;
+            margin: 0 auto;
+        }
+
+        .menu-category {
+            font-size: 2.2rem;
+            color: brown;
+            border-bottom: 0.2rem solid wheat;
+            padding-bottom: 0.5rem;
+        }
+
+        .menu-card {
+            margin-top: 3rem;
+        }
+
+        .food-name {
+            font-size: 1.6rem;
+            color: darkgreen;
+            margin-bottom: 0.5rem;
+        }
+
+        .food-description {
+            max-width: 40rem;
+            margin-bottom: 1rem;
+        }
+
+        .food-image-placeholder {
+            background-color: wheat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 0.5rem;
+            overflow: hidden;
+        }
+
+        img {
+            height: auto;
+            width: 100%;
+            display: block;
+        }
+
+        @media(min-width: 650px) {
+            img {
+                width: 50%;
+            }
+
+            .food-image-placeholder {
+                justify-content: flex-start;
+            }
+        }
+
+        .menu-footer {
+            text-align: center;
+            background-color: brown;
+            color: white;
+            padding: 2rem 1rem;
+        }
+
+        .menu-footer-text {
+            margin: 0;
+            font-size: 1rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="menu-header">
+        <h1 class="menu-restaurant-name">Tulkuya Signs</h1>
+        <p class="menu-subtitle">Traditional Gambian Cuisine</p>
+    </header>
+
+    <section class="menu-section">
+        <h2 class="menu-category">Main Dishes</h2>
+
+        <div class="menu-card">
+            <h3 class="food-name">Fish Pie</h3>
+            <p class="food-description">
+                Freshly baked fish pie with seasoned vegetables and Gambian spices.
+            </p>
+            <div class="food-image-placeholder">
+                <img src="2.JPG" alt="Fish Pie">
+            </div>
+        </div>
+
+        <div class="menu-card">
+            <h3 class="food-name">Grilled Chicken</h3>
+            <p class="food-description">
+                Flame-grilled chicken marinated with local herbs and served juicy and tender.
+            </p>
+            <div class="food-image-placeholder">
+                <img src="3.JPG" alt="grilled chicken">
+            </div>
+        </div>
+
+        <div class="menu-card">
+            <h3 class="food-name">Seafood Platter</h3>
+            <p class="food-description">
+                A mix of fresh fish, prawns, and calamari prepared Gambian-style.
+            </p>
+            <div class="food-image-placeholder">
+                <img src="1.JPG" alt="fried fish">
+            </div>
+        </div>
+
+        <div class="menu-card">
+            <h3 class="food-name">Yassa</h3>
+            <p class="food-description">
+                Chicken marinated in onions, mustard, and citrus, slow-cooked in classic Gambian style.
+            </p>
+            <div class="food-image-placeholder">
+            </div>
+        </div>
+
+        <div class="menu-card">
+            <h3 class="food-name">Domoda</h3>
+            <p class="food-description">
+                Traditional peanut stew cooked with vegetables and tender meat, served with rice.
+            </p>
+            <div class="food-image-placeholder">
+                <img src="7.jpg" alt="domoda">
+            </div>
+        </div>
+
+        <div class="menu-card">
+            <h3 class="food-name">Mbahal</h3>
+            <p class="food-description">
+                Ground peanut and fish-based dish seasoned with Gambian spices and served with rice.
+            </p>
+            <div class="food-image-placeholder">
+            </div>
+        </div>
+
+        <div class="menu-card">
+            <h3 class="food-name">Tuna Sandwich</h3>
+            <p class="food-description">
+                Fresh tuna mixed with vegetables, served in soft bread with a local twist.
+            </p>
+            <div class="food-image-placeholder">
+                <img src="4.JPG" alt="tuna sandwich">
+            </div>
+        </div>
+
+        <div class="menu-card">
+            <h3 class="food-name">Chicken and Chips</h3>
+            <p class="food-description">Fried Chicken & Chips Deep-fried, seasoned chicken pieces served with hot,
+                crispy chips. A classic favorite for all ages
+            </p>
+            <div class="food-image-placeholder">
+                <img src="8.jpg" alt="domoda">
+            </div>
+        </div>
+
+    </section>
+
+    <footer class="menu-footer">
+        <p class="menu-footer-text">
+            Deaf-Owned • Gambian Flavors • Visual Communication Welcome
+        </p>
+    </footer>
+
+</body>
+
+</html>

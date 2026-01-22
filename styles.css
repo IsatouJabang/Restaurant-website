@@ -1,0 +1,102 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: ivory; 
+    color: black;          
+    line-height: 1.6;
+}
+
+.site-header {
+    text-align: center;
+    background-color: darkred; 
+    color: white;
+    padding: 3rem;
+}
+
+.restaurant-name {
+    font-size: 3rem;
+    margin: 0;
+}
+
+.restaurant-tagline {
+    font-size: 1.2rem;
+}
+
+.main-navigation {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    background-color: wheat; 
+    padding: 1rem 0;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: darkred;
+    font-weight: bold;
+}
+
+.main {
+    background: url("10.jpg") center;
+    background-size: cover;
+    height: 40rem; 
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.main h1 {
+    font-size: 3rem;
+    margin: 0;
+}
+
+.main a {
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    background: orangered;
+    color: white;
+    text-decoration: none;
+    border-radius: 0.3rem;
+    margin-top: 1rem;
+}
+
+.content-section {
+    padding: 4rem 2rem;
+}
+
+.section-title {
+    font-size: 2rem;
+    color: darkred;
+}
+
+.section-text {
+    max-width: 40rem;
+}
+
+.menu-item {
+    margin-top: 2rem;
+}
+
+.menu-name {
+    font-size: 1.4rem;
+    color: darkgreen; 
+}
+
+.highlight-section {
+    background-color: wheat;
+}
+
+.site-footer {
+    text-align: center;
+    background-color: darkred;
+    color: white;
+    padding: 2rem;
+}
+
+.footer-text {
+    margin: 0;
+    font-size: 1rem;
+}
